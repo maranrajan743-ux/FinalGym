@@ -1,0 +1,1 @@
+console.log("Gym Website Loaded Successfully");
